@@ -6,6 +6,12 @@ import nltk
 from nltk.stem import PorterStemmer
 
 ps=PorterStemmer()
+import os
+
+nltk.data.path.insert(
+    0,
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "nltk_data")
+)
 
 def transform_text(text):
     text=text.lower()
