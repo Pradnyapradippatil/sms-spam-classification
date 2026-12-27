@@ -5,6 +5,8 @@ from nltk.corpus import stopwords
 import nltk
 from nltk.stem import PorterStemmer
 
+
+nltk.download('punkt_tab')
 ps=PorterStemmer()
 import os
 
